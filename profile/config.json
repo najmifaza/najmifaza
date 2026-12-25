@@ -1,0 +1,111 @@
+{
+  "username": "najmifaza",
+  "name": "NAJMI",
+  "role": "Informatics student · Full-stack & AI builder",
+  "location": "Purwokerto, Indonesia",
+  "portfolio": "https://najmifolio.vercel.app/",
+  "timeZone": "Asia/Jakarta",
+  "os": "Windows · Linux",
+  "stack": [
+    "Python",
+    "PHP",
+    "JavaScript",
+    "TypeScript",
+    "Java",
+    "React",
+    "Next.js",
+    "Tailwind CSS"
+  ],
+  "vibe": {
+    "tagline": "building campus tools, agents and small web things.",
+    "items": [
+      {
+        "label": "HOME",
+        "value": "Purwokerto · UTC+7"
+      },
+      {
+        "label": "DAILY OS",
+        "value": "Windows & Linux"
+      },
+      {
+        "label": "FLOW",
+        "value": "Campus builds & competitions"
+      },
+      {
+        "label": "SWEET SPOT",
+        "value": "Web apps & AI agents"
+      }
+    ]
+  },
+  "mindset": [
+    "Ship the working version first",
+    "Read the data before writing the code",
+    "Small teams, clear scope, no drama",
+    "Learn by building for real users"
+  ],
+  "projects": [
+    {
+      "name": "TalentOpsAI",
+      "badge": "AI AGENT",
+      "logo": "talentopsai.png",
+      "description": "Autonomous recruitment agent with privacy screening, deterministic scoring and a human approval gate.",
+      "role": "Builder",
+      "stack": "Python, JavaScript, HTML",
+      "status": "GTNIC 2026 & UINIC 8.0 entry",
+      "actions": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/najmifaza/TalentOpsAI"
+        },
+        {
+          "label": "Live demo",
+          "url": "https://talentops.ai.id"
+        }
+      ]
+    },
+    {
+      "name": "spk-lakaprior",
+      "badge": "DECISION SUPPORT",
+      "logo": "spk-lakaprior.png",
+      "description": "TOPSIS vs SAW system ranking 12 districts by traffic accident risk in Sukoharjo.",
+      "role": "Developer",
+      "stack": "PHP, Python, CSS",
+      "status": "Course project",
+      "actions": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/najmifaza/spk-lakaprior"
+        },
+        {
+          "label": "Docs",
+          "url": "https://github.com/najmifaza/spk-lakaprior#readme"
+        }
+      ]
+    },
+    {
+      "name": "KilasTugas",
+      "badge": "EDUCATION APP",
+      "logo": "kilastugas.png",
+      "description": "Breaks complex student task loads into small daily actions, with syllabus extraction and offline sync.",
+      "role": "Full-stack",
+      "stack": "FastAPI, React, MariaDB",
+      "status": "SIFest 2026 entry",
+      "actions": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/najmifaza/KilasTugas_SIFest_KmHarkatNegri_JadiH-1"
+        },
+        {
+          "label": "Live demo",
+          "url": "https://kilastugas.vercel.app"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/najmifaza"
+    }
+  ]
+}
