@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — f1e828b NajmiFolio / main — Refresh admin dashboard UI and interactions (25 Dec 2026 08:28 GMT+7). 218fd36 NajmiFolio / main — Polish admin controls and page metadata (25 Dec 2026 07:30 GMT+7). d5f43d8 NajmiFolio / main — Use serializable strings in i18n dictionaries (25 Dec 2026 06:31 GMT+7). 1e2d785 NajmiFolio / main — Scope experience ordering by category (25 Dec 2026 06:23 GMT+7). 3dff860 NajmiFolio / main — Separate professional and organization experience (25 Dec 2026 06:02 GMT+7). 6302862 NajmiFolio / main — Sync GitHub calendar with DOM theme (25 Dec 2026 05:32 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 643881a NajmiFolio / main — Switch database and media config to MySQL (25 Dec 2026 11:13 GMT+7). f1e828b NajmiFolio / main — Refresh admin dashboard UI and interactions (25 Dec 2026 08:28 GMT+7). 218fd36 NajmiFolio / main — Polish admin controls and page metadata (25 Dec 2026 07:30 GMT+7). d5f43d8 NajmiFolio / main — Use serializable strings in i18n dictionaries (25 Dec 2026 06:31 GMT+7). 1e2d785 NajmiFolio / main — Scope experience ordering by category (25 Dec 2026 06:23 GMT+7). 3dff860 NajmiFolio / main — Separate professional and organization experience (25 Dec 2026 06:02 GMT+7)"></picture>
 </p>
 
 <p align="center">
