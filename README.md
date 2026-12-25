@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 332145d najmifaza — update skill (25 Dec 2026 10:13 GMT+7). 6c3366a najmifaza — add skill (25 Dec 2026 10:09 GMT+7). c9cba1b najmifaza — feat: generated SVG profile cards (25 Dec 2026 08:47 GMT+7). 6302862 NajmiFolio / main — Sync GitHub calendar with DOM theme (25 Dec 2026 05:32 GMT+7). 6007429 NajmiFolio / main — Delete SKILL.md (25 Dec 2026 05:21 GMT+7). 79907b3 TalentOpsAI / main — Remove obsolete audit reports (19 Dec 2026 07:47 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — f1e828b NajmiFolio / main — Refresh admin dashboard UI and interactions (25 Dec 2026 08:28 GMT+7). 218fd36 NajmiFolio / main — Polish admin controls and page metadata (25 Dec 2026 07:30 GMT+7). d5f43d8 NajmiFolio / main — Use serializable strings in i18n dictionaries (25 Dec 2026 06:31 GMT+7). 1e2d785 NajmiFolio / main — Scope experience ordering by category (25 Dec 2026 06:23 GMT+7). 3dff860 NajmiFolio / main — Separate professional and organization experience (25 Dec 2026 06:02 GMT+7). 6302862 NajmiFolio / main — Sync GitHub calendar with DOM theme (25 Dec 2026 05:32 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -18,20 +18,20 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Sample data — Commits 1,717, PRs 94, Issues 37, Stars 186, Repos 24. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Sample data — Repository bytes · all owned public repos, including forks — TypeScript 43%, JavaScript 24%, Python 14%, CSS 11%, HTML 8%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 911, PRs 6, Issues 0, Stars 23, Repos 50. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — PHP 29%, HTML 23%, JavaScript 18%, Python 16%, TypeScript 9%, Other 5%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Sample data — Coding rhythm — Sample data. Peak weekday: Wed (372). Peak month: Aug (242). Commit hour chart uses 0 public commits in Asia/Jakarta; peak hour 00:00 with 0 (0% between 19:00 and 01:59)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 231/370d · Avg 4.8/day. Peak weekday: Mon (199). Peak month: Oct (302). Commit hour chart uses 300 public commits in Asia/Jakarta; peak hour 20:00 with 29 (31% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Sample data — Open source and PR spotlight — 0 public pull requests across no repositories. "></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 6 public pull requests across aqilkmy/Form-Pemesanan-Nakoms, najmifaza/BEM-U_Url_Shortener, najmifaza/TajwidApps. aqilkmy/Form-Pemesanan-Nakoms #2 yellow to dertuctive style (merged). aqilkmy/Form-Pemesanan-Nakoms #1 Najmi&apos;s branch (merged). najmifaza/BEM-U_Url_Shortener #3 searchbar (merged). najmifaza/BEM-U_Url_Shortener #2 Swap GlassMorphCard, adjust layout &amp; slug rules (merged)"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Sample data — Contributions 2,094 (Jan 1 – Dec 31, 2025). Current streak 9d (Dec 23 – Dec 31, 2025). Longest streak 28d (Aug 12 – Sep 8, 2025)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 1,120 (Dec 21, 2025 – Dec 25, 2026). Current streak 3d (Dec 23 – Dec 25, 2026). Longest streak 11d (Apr 5 – Apr 15, 2026)"></picture>
 </p>
 
 <p align="center">
@@ -39,13 +39,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/najmifaza/TalentOpsAI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img align="top" width="49%" src="profile/cards/project-1-light.svg" alt="TalentOpsAI (AI AGENT) — Autonomous recruitment agent with privacy screening, deterministic scoring and a human approval gate. Role: Builder. Stack: Python, JavaScript, HTML. Status: GTNIC 2026 &amp; UINIC 8.0 entry."></picture></a>
-  <a href="https://github.com/najmifaza/spk-lakaprior"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img align="top" width="49%" src="profile/cards/project-2-light.svg" alt="spk-lakaprior (DECISION SUPPORT) — TOPSIS vs SAW system ranking 12 districts by traffic accident risk in Sukoharjo. Role: Developer. Stack: PHP, Python, CSS. Status: Course project."></picture></a><br>
+  <a href="https://github.com/najmifaza/TalentOpsAI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img align="top" width="49%" src="profile/cards/project-1-light.svg" alt="TalentOpsAI (AI AGENT) — Autonomous recruitment agent with privacy screening, deterministic scoring and a human approval gate. Role: Builder. Stack: Python, JavaScript, HTML. Status: GTNIC 2026 &amp; UINIC 8.0 entry. Repo: 1 stars · pushed 2026-12-19."></picture></a>
+  <a href="https://github.com/najmifaza/spk-lakaprior"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img align="top" width="49%" src="profile/cards/project-2-light.svg" alt="spk-lakaprior (DECISION SUPPORT) — TOPSIS vs SAW system ranking 12 districts by traffic accident risk in Sukoharjo. Role: Developer. Stack: PHP, Python, CSS. Status: Course project. Repo: 0 stars · pushed 2026-12-21."></picture></a><br>
   <a href="https://github.com/najmifaza/TalentOpsAI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-action-1-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-1-action-1-light.svg" alt="TalentOpsAI — GitHub"></picture></a><a href="https://talentops.ai.id"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-action-2-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-1-action-2-light.svg" alt="TalentOpsAI — Live demo"></picture></a> <a href="https://github.com/najmifaza/spk-lakaprior"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-action-1-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-2-action-1-light.svg" alt="spk-lakaprior — GitHub"></picture></a><a href="https://github.com/najmifaza/spk-lakaprior#readme"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-action-2-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-2-action-2-light.svg" alt="spk-lakaprior — Docs"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/najmifaza/KilasTugas_SIFest_KmHarkatNegri_JadiH-1"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img align="top" width="99%" src="profile/cards/project-3-light.svg" alt="KilasTugas (EDUCATION APP) — Breaks complex student task loads into small daily actions, with syllabus extraction and offline sync. Role: Full-stack. Stack: FastAPI, React, MariaDB. Status: SIFest 2026 entry."></picture></a><br>
+  <a href="https://github.com/najmifaza/KilasTugas_SIFest_KmHarkatNegri_JadiH-1"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img align="top" width="99%" src="profile/cards/project-3-light.svg" alt="KilasTugas (EDUCATION APP) — Breaks complex student task loads into small daily actions, with syllabus extraction and offline sync. Role: Full-stack. Stack: FastAPI, React, MariaDB. Status: SIFest 2026 entry. Stars: 0, pushed 2026-10-11."></picture></a><br>
   <a href="https://github.com/najmifaza/KilasTugas_SIFest_KmHarkatNegri_JadiH-1"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-action-1-dark.svg"><img align="top" width="49.5%" src="profile/cards/project-3-action-1-light.svg" alt="KilasTugas — GitHub"></picture></a><a href="https://kilastugas.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-action-2-dark.svg"><img align="top" width="49.5%" src="profile/cards/project-3-action-2-light.svg" alt="KilasTugas — Live demo"></picture></a>
 </p>
 
