@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 3c3386f ai-studio / main — feat(core): initialize TugasTim Kanban web application (26 Dec 2026 11:36 GMT+7). c65b9e6 ai-studio / main — Initial commit (26 Dec 2026 11:35 GMT+7). cb0683e BEM-U_Url_Shortener / master — Merge pull request #4 from nakoms-26/master (25 Dec 2026 22:24 GMT+7). 643881a NajmiFolio / main — Switch database and media config to MySQL (25 Dec 2026 11:13 GMT+7). f1e828b NajmiFolio / main — Refresh admin dashboard UI and interactions (25 Dec 2026 08:28 GMT+7). 218fd36 NajmiFolio / main — Polish admin controls and page metadata (25 Dec 2026 07:30 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — d07bf39 NajmiFolio / main — Improve resource hints and calendar stability (26 Dec 2026 12:32 GMT+7). 5621457 NajmiFolio / main — Optimize portfolio page performance (26 Dec 2026 12:18 GMT+7). 3c3386f ai-studio / main — feat(core): initialize TugasTim Kanban web application (26 Dec 2026 11:36 GMT+7). c65b9e6 ai-studio / main — Initial commit (26 Dec 2026 11:35 GMT+7). cb0683e BEM-U_Url_Shortener / master — Merge pull request #4 from nakoms-26/master (25 Dec 2026 22:24 GMT+7). 643881a NajmiFolio / main — Switch database and media config to MySQL (25 Dec 2026 11:13 GMT+7)"></picture>
 </p>
 
 <p align="center">
