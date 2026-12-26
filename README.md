@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — cb0683e BEM-U_Url_Shortener / master — Merge pull request #4 from nakoms-26/master (25 Dec 2026 22:24 GMT+7). 643881a NajmiFolio / main — Switch database and media config to MySQL (25 Dec 2026 11:13 GMT+7). f1e828b NajmiFolio / main — Refresh admin dashboard UI and interactions (25 Dec 2026 08:28 GMT+7). 218fd36 NajmiFolio / main — Polish admin controls and page metadata (25 Dec 2026 07:30 GMT+7). d5f43d8 NajmiFolio / main — Use serializable strings in i18n dictionaries (25 Dec 2026 06:31 GMT+7). 1e2d785 NajmiFolio / main — Scope experience ordering by category (25 Dec 2026 06:23 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 3c3386f ai-studio / main — feat(core): initialize TugasTim Kanban web application (26 Dec 2026 11:36 GMT+7). c65b9e6 ai-studio / main — Initial commit (26 Dec 2026 11:35 GMT+7). cb0683e BEM-U_Url_Shortener / master — Merge pull request #4 from nakoms-26/master (25 Dec 2026 22:24 GMT+7). 643881a NajmiFolio / main — Switch database and media config to MySQL (25 Dec 2026 11:13 GMT+7). f1e828b NajmiFolio / main — Refresh admin dashboard UI and interactions (25 Dec 2026 08:28 GMT+7). 218fd36 NajmiFolio / main — Polish admin controls and page metadata (25 Dec 2026 07:30 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -18,12 +18,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 932, PRs 7, Issues 0, Stars 23, Repos 50. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — PHP 26%, HTML 20%, TypeScript 19%, JavaScript 16%, Python 15%, Other 4%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 934, PRs 7, Issues 0, Stars 23, Repos 51. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — PHP 25%, TypeScript 22%, HTML 20%, JavaScript 15%, Python 14%, Other 4%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 235/370d · Avg 4.9/day. Peak weekday: Mon (208). Peak month: Oct (303). Commit hour chart uses 300 public commits in Asia/Jakarta; peak hour 20:00 with 30 (32% between 19:00 and 01:59)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 236/371d · Avg 4.9/day. Peak weekday: Mon (208). Peak month: Oct (303). Commit hour chart uses 300 public commits in Asia/Jakarta; peak hour 20:00 with 29 (31% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 1,142 (Dec 21, 2025 – Dec 25, 2026). Current streak 3d (Dec 23 – Dec 25, 2026). Longest streak 11d (Apr 5 – Apr 15, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 1,145 (Dec 21, 2025 – Dec 26, 2026). Current streak 4d (Dec 23 – Dec 26, 2026). Longest streak 11d (Apr 5 – Apr 15, 2026)"></picture>
 </p>
 
 <p align="center">
