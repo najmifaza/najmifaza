@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 236/366d · Avg 4.9/day. Peak weekday: Mon (208). Peak month: Oct (303). Commit hour chart uses 300 public commits in Asia/Jakarta; peak hour 20:00 with 29 (31% between 19:00 and 01:59)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 236/367d · Avg 4.9/day. Peak weekday: Mon (208). Peak month: Oct (303). Commit hour chart uses 300 public commits in Asia/Jakarta; peak hour 20:00 with 29 (31% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 1,145 (Dec 28, 2025 – Dec 28, 2026). Current streak 0d (No current streak). Longest streak 11d (Apr 5 – Apr 15, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 1,145 (Dec 28, 2025 – Dec 29, 2026). Current streak 0d (No current streak). Longest streak 11d (Apr 5 – Apr 15, 2026)"></picture>
 </p>
 
 <p align="center">
