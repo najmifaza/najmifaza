@@ -105,10 +105,17 @@ test('reads all public branch pages, skipping bots and merging shared history', 
       repositories:{nodes:[repo],pageInfo:pageInfo(null)}}},
     {node:{refs:{nodes:[branch('dev',commit(2),commit(1))],pageInfo:pageInfo(null)}}},
   ];
+  let rateLimited = false;
   const profile = await fetchProfile('Meow','test-token',async (url,options)=>{
     if (url.startsWith('https://api.github.com/search/commits?')) return Response.json({ total_count: 0, items: [] });
     if (url.startsWith('https://api.github.com/repos/')) return Response.json({ stargazers_count: 0, pushed_at: '2026-01-02T00:00:00Z' });
-    if (url.startsWith('https://api.github.com/search/issues?')) return Response.json({ total_count: 0, items: [] });
+    if (url.startsWith('https://api.github.com/search/issues?')) {
+      if (!rateLimited) {
+        rateLimited = true;
+        return Response.json({ message: 'API rate limit exceeded' }, { status: 403, headers: { 'retry-after': '1' } });
+      }
+      return Response.json({ total_count: 0, items: [] });
+    }
     const {query,variables}=JSON.parse(options.body);
     if (responses.length===2) assert.match(query,/privacy: PUBLIC/);
     else assert.deepEqual(variables,{id:'R',after:'next'});

@@ -86,12 +86,28 @@ export async function fetchProfile(username, token, request = fetch) {
   }
 
   async function rest(path) {
-    const response = await request('https://api.github.com/' + path, {
-      headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' },
-      signal: AbortSignal.timeout(30000),
-    });
-    if (!response.ok) throw new Error('GitHub REST returned HTTP ' + response.status + ' for ' + path + '.');
-    return response.json();
+    // Search API quota is tiny and shared across runner IPs, so 403/429 are usually transient.
+    for (let attempt = 0; ; attempt++) {
+      const response = await request('https://api.github.com/' + path, {
+        headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' },
+        signal: AbortSignal.timeout(30000),
+      });
+      const text = await response.text();
+      if (response.ok) return JSON.parse(text);
+      const headers = response.headers;
+      const transient = response.status === 429 || [502, 503].includes(response.status) ||
+        headers.get('x-ratelimit-remaining') === '0' || Boolean(headers.get('retry-after')) ||
+        /rate limit|abuse/i.test(text);
+      if (attempt < 3 && transient) {
+        const reset = Number(headers.get('x-ratelimit-reset')) * 1000 - Date.now();
+        const retryAfter = Number(headers.get('retry-after')) * 1000;
+        const wait = Math.min(Math.max(retryAfter || reset || 0, 2000 * 2 ** attempt), 90000);
+        console.warn(`GitHub REST HTTP ${response.status} for ${path}; retrying in ${wait}ms.`);
+        await new Promise(resolve => setTimeout(resolve, wait));
+        continue;
+      }
+      throw new Error(`GitHub REST returned HTTP ${response.status} for ${path}: ${text.slice(0, 200)}`);
+    }
   }
 
   const languages = new Map();
