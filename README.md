@@ -19,7 +19,7 @@
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 935, PRs 7, Issues 0, Stars 23, Repos 51. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — PHP 25%, TypeScript 22%, HTML 20%, JavaScript 15%, Python 14%, Other 4%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — PHP 25%, TypeScript 21%, HTML 20%, JavaScript 16%, Python 14%, Other 4%"></picture>
 </p>
 
 <p align="center">
