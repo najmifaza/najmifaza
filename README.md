@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — afc0dc8 Intern_XinxunNewMaterialTechnologyIndonesia / main — Rencana sistem dashboard karyawan + contoh dashboard ApexCharts (31 Dec 2026 12:16 GMT+7). d07bf39 NajmiFolio / main — Improve resource hints and calendar stability (26 Dec 2026 12:32 GMT+7). 5621457 NajmiFolio / main — Optimize portfolio page performance (26 Dec 2026 12:18 GMT+7). 3c3386f ai-studio / main — feat(core): initialize TugasTim Kanban web application (26 Dec 2026 11:36 GMT+7). c65b9e6 ai-studio / main — Initial commit (26 Dec 2026 11:35 GMT+7). cb0683e BEM-U_Url_Shortener / master — Merge pull request #4 from nakoms-26/master (25 Dec 2026 22:24 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — baa3778 Intern_XinxunNewMaterialTechnologyIndonesia / main — Tandai Excel sebagai data dummy; catatan struktur file + permintaan H… (31 Dec 2026 18:53 GMT+7). 23631bc Intern_XinxunNewMaterialTechnologyIndonesia / main — Rencana sistem dashboard karyawan + contoh dashboard ApexCharts (31 Dec 2026 12:16 GMT+7). d07bf39 NajmiFolio / main — Improve resource hints and calendar stability (26 Dec 2026 12:32 GMT+7). 5621457 NajmiFolio / main — Optimize portfolio page performance (26 Dec 2026 12:18 GMT+7). 3c3386f ai-studio / main — feat(core): initialize TugasTim Kanban web application (26 Dec 2026 11:36 GMT+7). c65b9e6 ai-studio / main — Initial commit (26 Dec 2026 11:35 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -18,12 +18,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 935, PRs 7, Issues 0, Stars 23, Repos 52. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 937, PRs 7, Issues 0, Stars 23, Repos 52. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — PHP 25%, TypeScript 21%, HTML 20%, JavaScript 16%, Python 14%, Other 4%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 239/369d · Avg 4.8/day. Peak weekday: Mon (208). Peak month: Oct (303). Commit hour chart uses 300 public commits in Asia/Jakarta; peak hour 20:00 with 29 (31% between 19:00 and 01:59)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 239/369d · Avg 4.8/day. Peak weekday: Mon (208). Peak month: Oct (303). Commit hour chart uses 300 public commits in Asia/Jakarta; peak hour 20:00 with 28 (31% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 1,148 (Dec 28, 2025 – Dec 31, 2026). Current streak 3d (Dec 29 – Dec 31, 2026). Longest streak 11d (Apr 5 – Apr 15, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 1,150 (Dec 28, 2025 – Dec 31, 2026). Current streak 3d (Dec 29 – Dec 31, 2026). Longest streak 11d (Apr 5 – Apr 15, 2026)"></picture>
 </p>
 
 <p align="center">
