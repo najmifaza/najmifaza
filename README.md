@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 760ee36 Intern_XinxunNewMaterialTechnologyIndonesia / main — Sumber data tunggal DATABASE KARYAWAN; HEADCOUNT ACTUAL tidak dipakai… (01 Jan 2027 02:41 GMT+7). 12d5122 Intern_XinxunNewMaterialTechnologyIndonesia / main — Hapus keterangan tanya HR di diagram mapping (01 Jan 2027 02:29 GMT+7). 6f34f66 Intern_XinxunNewMaterialTechnologyIndonesia / main — Tambah diagram mapping dept/divisi (draw.io XML) (01 Jan 2027 02:24 GMT+7). baa3778 Intern_XinxunNewMaterialTechnologyIndonesia / main — Tandai Excel sebagai data dummy; catatan struktur file + permintaan H… (31 Dec 2026 18:53 GMT+7). 23631bc Intern_XinxunNewMaterialTechnologyIndonesia / main — Rencana sistem dashboard karyawan + contoh dashboard ApexCharts (31 Dec 2026 12:16 GMT+7). d07bf39 NajmiFolio / main — Improve resource hints and calendar stability (26 Dec 2026 12:32 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — bb107fe Intern_XinxunNewMaterialTechnologyIndonesia / main — Tambah template upload Excel kosong (dropdown) + izin xlsx di folder … (01 Jan 2027 15:55 GMT+7). 86db756 Intern_XinxunNewMaterialTechnologyIndonesia / main — LAST EDUCATION digabung per jenjang setara (SMA/SMK, SMP) (01 Jan 2027 15:50 GMT+7). 1da173c Intern_XinxunNewMaterialTechnologyIndonesia / main — Dashboard: divisi QC gabung QUALITY CONTROL (01 Jan 2027 15:49 GMT+7). 7b6cde9 Intern_XinxunNewMaterialTechnologyIndonesia / main — Daftar acuan dept &amp; divisi; QC dan QUALITY CONTROL satu divisi (01 Jan 2027 15:49 GMT+7). 6452d43 Intern_XinxunNewMaterialTechnologyIndonesia / main — Nilai baku PTKP (12 kode + nominal) dan gender L/P (01 Jan 2027 15:30 GMT+7). 309ba45 Intern_XinxunNewMaterialTechnologyIndonesia / main — Keputusan HR: basis karyawan aktif WNI, target 71,8% tercapai, upload… (01 Jan 2027 15:19 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -18,12 +18,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 940, PRs 7, Issues 0, Stars 23, Repos 52. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 946, PRs 7, Issues 0, Stars 23, Repos 52. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — PHP 25%, TypeScript 21%, HTML 20%, JavaScript 16%, Python 14%, Other 4%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 239/370d · Avg 4.8/day. Peak weekday: Mon (208). Peak month: Oct (303). Commit hour chart uses 300 public commits in Asia/Jakarta; peak hour 20:00 with 28 (30% between 19:00 and 01:59)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 240/370d · Avg 4.8/day. Peak weekday: Mon (208). Peak month: Oct (303). Commit hour chart uses 300 public commits in Asia/Jakarta; peak hour 11:00 with 26 (29% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 1,153 (Dec 28, 2025 – Jan 1, 2027). Current streak 3d (Dec 29 – Dec 31, 2026). Longest streak 11d (Apr 5 – Apr 15, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 1,159 (Dec 28, 2025 – Jan 1, 2027). Current streak 4d (Dec 29, 2026 – Jan 1, 2027). Longest streak 11d (Apr 5 – Apr 15, 2026)"></picture>
 </p>
 
 <p align="center">
